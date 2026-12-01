@@ -1,12 +1,12 @@
 {
-  "fixture_last_date": "2026-11-20",
+  "fixture_last_date": "2026-11-27",
   "n_assets": 29,
   "walk_forward_252": {
     "n_folds": 127,
     "optimizer_before_costs": 2.779029,
-    "optimizer_after_costs": 2.250184,
+    "optimizer_after_costs": 2.250185,
     "equal_weight_before_costs": 4.326437,
-    "t_stat_excess_after_costs": -1.056586
+    "t_stat_excess_after_costs": -1.056584
   },
   "methods_252": {
     "equal_weight": {
@@ -20,21 +20,21 @@
     },
     "min_variance": {
       "n_folds": 127,
-      "compounded_net": 2.592413,
-      "sharpe_net": 0.947955,
+      "compounded_net": 2.591968,
+      "sharpe_net": 0.947869,
       "vol_annual": 0.138403,
-      "max_drawdown": -0.258449,
-      "max_drawdown_fold_end": -0.211003,
-      "avg_turnover": 0.20983,
+      "max_drawdown": -0.258454,
+      "max_drawdown_fold_end": -0.210887,
+      "avg_turnover": 0.209839,
       "sharpe_diff_vs_equal_weight": {
-        "diff": -0.184188,
-        "lo": -0.498892,
-        "hi": 0.069714
+        "diff": -0.184274,
+        "lo": -0.498887,
+        "hi": 0.069733
       }
     },
     "inverse_vol": {
       "n_folds": 127,
-      "compounded_net": 4.011082,
+      "compounded_net": 4.011083,
       "sharpe_net": 1.126869,
       "vol_annual": 0.145725,
       "max_drawdown": -0.328389,
@@ -48,16 +48,16 @@
     },
     "blend_50_50": {
       "n_folds": 127,
-      "compounded_net": 3.382638,
-      "sharpe_net": 1.072417,
+      "compounded_net": 3.382374,
+      "sharpe_net": 1.072377,
       "vol_annual": 0.140414,
-      "max_drawdown": -0.296351,
-      "max_drawdown_fold_end": -0.220323,
-      "avg_turnover": 0.118596,
+      "max_drawdown": -0.296372,
+      "max_drawdown_fold_end": -0.220324,
+      "avg_turnover": 0.118595,
       "sharpe_diff_vs_equal_weight": {
-        "diff": -0.059726,
-        "lo": -0.186235,
-        "hi": 0.060949
+        "diff": -0.059766,
+        "lo": -0.186186,
+        "hi": 0.060871
       }
     },
     "max_sharpe": {
@@ -65,13 +65,13 @@
       "compounded_net": 2.282134,
       "sharpe_net": 0.711449,
       "vol_annual": 0.18229,
-      "max_drawdown": -0.315986,
+      "max_drawdown": -0.315987,
       "max_drawdown_fold_end": -0.261879,
       "avg_turnover": 0.539142,
       "sharpe_diff_vs_equal_weight": {
         "diff": -0.420695,
-        "lo": -0.955387,
-        "hi": 0.023987
+        "lo": -0.955386,
+        "hi": 0.023986
       }
     }
   },
@@ -94,7 +94,7 @@
     "avg_turnover": 0.0,
     "sharpe_diff_vs_equal_weight": {
       "diff": -0.368289,
-      "lo": -0.529473,
+      "lo": -0.529474,
       "hi": -0.226815
     }
   }
